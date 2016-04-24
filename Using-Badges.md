@@ -1,4 +1,4 @@
-You can place badges on your OpenBazaar page to identify your Terms & Conditions, as well as any alternative modules.
+You can place badges on your OpenBazaar page to identify your Terms & Conditions, as well as any [alternative modules](https://github.com/obmods/anubis/blob/master/modules.md).
 
 To place a badge, navigate in the OpenBazaar client to Settings -> Page -> About, and paste this HTML at the top:
 
