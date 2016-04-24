@@ -8,7 +8,7 @@ To place a badge, navigate in the OpenBazaar client to Settings -> Page -> About
 
 Now find the badge you want on a webpage, like this one: <a href="https://github.com/obmods/anubis#"><img src="https://camo.githubusercontent.com/4b1f65a4a69f49982097aa0f9aede9793e132bf7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5465726d73253230253236253230436f6e646974696f6e732d416e756269732d626c75652e737667"></a>
 
-Right click -> Copy Link. Paste that link into the first set of double-quotes:
+Right click -> Copy Link (Address). Paste that link into the first set of double-quotes:
 
 ```html
 <a href="https://github.com/obmods/anubis#"><img src=""></a>
