@@ -20,4 +20,4 @@ Go back to the badge, and Right click -> Copy Image Address. Paste that link int
 <a href="https://github.com/obmods/anubis#"><img src="https://camo.githubusercontent.com/4b1f65a4a69f49982097aa0f9aede9793e132bf7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5465726d73253230253236253230436f6e646974696f6e732d416e756269732d626c75652e737667"></a>
 ```
 
-That's it! If you want to add more badges for modules, put a space after `</a>`, and repeat the process.
+That's it! If you want to add more badges for modules, put a space after `</a>`, and repeat the process. Then hit Save Changes.
